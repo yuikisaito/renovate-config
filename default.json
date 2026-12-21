@@ -17,6 +17,11 @@
       "minimumReleaseAge": "0"
     },
     {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/**"],
+      "minimumReleaseAge": null
+    },
+    {
       "extends": ["packages:vitePlus"],
       "matchUpdateTypes": ["major"],
       "groupName": "vite+ packages"
