@@ -18,7 +18,7 @@
     },
     {
       "matchDatasources": ["docker"],
-      "matchPackageNames": ["ghcr.io/**"],
+      "matchPackageNames": ["ghcr.io/**", "mcr.microsoft.com/**"],
       "minimumReleaseAge": null
     },
     {
